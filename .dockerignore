@@ -1,0 +1,12 @@
+.agents
+.aws
+.codex
+.git
+.github
+.next
+.remember
+.serena
+.env*
+coverage
+node_modules
+*.tsbuildinfo
