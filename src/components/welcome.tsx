@@ -190,9 +190,9 @@ export function Welcome({ configured }: { configured: boolean }) {
               </Button>
             </p>
           )}
-          <Link href="/demo" className="demo-link">
+          {/* <Link href="/demo" className="demo-link">
             <CalendarDays size={17} /> Xem lịch mẫu <ArrowRight size={15} />
-          </Link>
+          </Link> */}
         </div>
         <span className="welcome-footer">Hệ thống quản lý phòng thực hành</span>
       </div>
