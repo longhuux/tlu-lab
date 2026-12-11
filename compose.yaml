@@ -1,0 +1,23 @@
+name: tlu-lab
+
+services:
+  app:
+    image: tlu-lab:local
+    build: .
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - 'fetch("http://127.0.0.1:3000/demo").then(response => process.exit(response.ok ? 0 : 1)).catch(() => process.exit(1))'
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    env_file:
+      - path: .env.local
+        required: false
+    environment:
+      BETTER_AUTH_URL: http://localhost:${TLU_LAB_DOCKER_PORT:-3100}
+    ports:
+      - "127.0.0.1:${TLU_LAB_DOCKER_PORT:-3100}:3000"

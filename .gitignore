@@ -1,0 +1,14 @@
+node_modules/
+.next/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+!.env.example
+
+# Local tool state
+/.agents/
+/.aws/
+/.codex/
+/.remember/
+/.serena/
